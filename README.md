@@ -6,7 +6,7 @@
 
 **A versatile, elegant, and efficient signing tool for iOS.**
 
-SideKite brings app discovery, Apple ID and certificate signing, installation, JIT, plugin management, and file tools together on your iPhone or iPad.
+SideKite brings loopback-free Apple ID and certificate signing, an AI Agent assistant, app downgrade & decryption, installation, JIT, plugin management, and file tools together on your iPhone or iPad.
 
 [Download for iOS](https://github.com/zhosix/sidekite/releases/latest) · [SideKite Pair](https://github.com/zhosix/sidekitepair) · [Website](https://sidekite.zhosix.com/) · [Support](#support)
 
@@ -15,18 +15,30 @@ SideKite brings app discovery, Apple ID and certificate signing, installation, J
 1. **Apple ID signing**  
    Sign with multiple Apple IDs, manage accounts separately, renew signatures automatically, and export the corresponding signing certificates. Choose an Apple ID from the signing page just like a certificate.
 
-2. **Certificate signing and batch signing**  
+2. **Loopback-free, Wi-Fi-free pairing**  
+   Use Apple ID signing anywhere you have internet access—including automatic renewal, Apple ID installation, and advanced app management—without enabling a local loopback VPN or connecting to Wi-Fi.
+
+3. **SideKite Assistant (AI Agent)**  
+   Manage and handle workflows and troubleshooting end to end, including direct device control so even beginners can easily unlock SideKite's full capabilities.
+
+4. **Certificate signing and batch signing**  
    Sign IPA files with imported certificates, process multiple apps in a batch, and reuse or restore signing settings.
 
    Repeated signing of the same IPA within a short period can be faster, especially for large packages.
 
-3. **JIT support**  
+5. **App Store and TestFlight app downgrade & decryption**  
+   Downgrade and decrypt App Store and TestFlight apps to obtain historical versions and decrypted IPA files.
+
+6. **Delisted app downgrade & decryption**  
+   Downgrade and decrypt delisted apps to recover historical versions and decrypted IPA files.
+
+7. **JIT support**  
    Enable JIT and configure automatic activation for selected apps.
 
-4. **Flexible injection and dependencies**  
+8. **Flexible injection and dependencies**  
    Customize injection paths, add multiple libraries, and choose weak or required dependencies to suit the target app.
 
-5. **Enhanced plugin management**  
+9. **Enhanced plugin management**  
    Take finer control of plugin behavior:
 
    - Switch plugin languages
@@ -37,23 +49,23 @@ SideKite brings app discovery, Apple ID and certificate signing, installation, J
    - Block automatic external redirects from plugins
    - View plugin and activity diagnostics
 
-6. **App sources and quick apps**  
-   Browse app sources and jailbreak repositories, including supported paid repositories.
+10. **App sources and quick apps**  
+    Browse app sources and jailbreak repositories, including supported paid repositories.
 
-   Add GitHub, direct-link, and OpenList resources as quick apps, and download historical versions from GitHub app details.
+    Add GitHub, direct-link, and OpenList resources as quick apps, and download historical versions from GitHub app details.
 
-7. **Advanced file tools**  
-   Extract, edit, modify dependencies, and repackage IPA, DEB, dylib, and other supported files. Repair file-import associations for supported self-signed apps.
+11. **Advanced file tools**  
+    Extract, edit, modify dependencies, and repackage IPA, DEB, dylib, and other supported files. Repair file-import associations for supported self-signed apps.
 
-8. **Installation and device app management**  
-   Choose from multiple installation methods, including idevice installation with Advanced Installation. View installed app details such as expiration dates and permissions, and find and favorite TestFlight apps.
+12. **Installation and device app management**  
+    Choose from multiple installation methods, including idevice installation with Advanced Installation. View installed app details such as expiration dates and permissions, and find and favorite TestFlight apps.
 
-9. **File transfers and device connectivity**  
-   Use SideKite as a WebDAV server or client, discover nearby devices, and transfer files over HTTP.
+13. **File transfers and device connectivity**  
+    Use SideKite as a WebDAV server or client, discover nearby devices, and transfer files over HTTP.
 
-   Use the macOS and Windows companion, [SideKite Pair](https://github.com/zhosix/sidekitepair), to install signed IPAs and create Remote Pairing files.
+    Use the macOS and Windows companion, [SideKite Pair](https://github.com/zhosix/sidekitepair), to install signed IPAs and create Remote Pairing files.
 
-10. **Make it your own**  
+14. **Make it your own**  
     Choose interface languages, theme colors, app icons, and signing-page layouts to fit your workflow.
 
 > Some JIT, advanced installation, and device-management features require device pairing and additional setup. Follow the instructions in the app for your device and iOS version.
@@ -103,7 +115,7 @@ Click a code to view it at full size, then scan or save it using the correspondi
 
 **全能、美观、高效的 iOS 端签名工具。**
 
-从应用获取、Apple ID 与证书签名，到安装管理、JIT、插件增强与文件处理，SideKite 将常用工具与进阶功能整合在你的 iPhone 或 iPad 上。
+从免回环免 Wi-Fi 配对、小鸢助手（AI Agent）、应用降级解密，到 Apple ID 与证书签名、安装管理、JIT、插件增强与文件处理，SideKite 将常用工具与进阶功能整合在你的 iPhone 或 iPad 上。
 
 [下载 iOS 版](https://github.com/zhosix/sidekite/releases/latest) · [SideKite Pair](https://github.com/zhosix/sidekitepair) · [官方网站](https://sidekite.zhosix.com/) · [支持](#支持)
 
@@ -112,18 +124,30 @@ Click a code to view it at full size, then scan or save it using the correspondi
 1. **Apple ID 签名**  
    支持多账户登录、自动续签和导出对应 ID 证书，在签名页可像选择证书一样选择不同 Apple ID 来签名 IPA。
 
-2. **证书签名与批量签名**  
+2. **免回环免 Wi-Fi 配对**  
+   有网就能用 Apple ID 签，包括续签、ID 签安装、高级应用管理等操作，全都不需要开启本地回环，也不需要连接 Wi-Fi。
+
+3. **小鸢助手（AI Agent）**  
+   管控处理一切问题与操作，支持直接接管设备执行流程，新手也能轻松玩转 SideKite 强大功能。
+
+4. **证书签名与批量签名**  
    使用导入的证书签名 IPA，支持批量处理、签名设置记忆与还原。
 
    短时间内多次签名同一 IPA 可获得提速，大型 IPA 收益更明显。
 
-3. **JIT 支持**  
+5. **App Store 与 TestFlight 应用降级和解密（脱壳）**  
+   支持 App Store 和 TestFlight 应用的版本降级和解密（脱壳），轻松获取历史版本与解密 IPA。
+
+6. **已下架 App 版本降级和解密（脱壳）**  
+   支持已下架应用的版本降级和解密（脱壳），方便找回并导出历史版本与解密 IPA。
+
+7. **JIT 支持**  
    支持开启 JIT，并可为指定 App 配置自动启用。
 
-4. **灵活注入与依赖调整**  
+8. **灵活注入与依赖调整**  
    支持自定义注入路径、多依赖写入，以及弱依赖、强依赖等设置，按目标 App 的需要调整。
 
-5. **增强插件管理**  
+9. **增强插件管理**  
    更细致地控制插件行为：
 
    - 切换插件语言
@@ -134,23 +158,23 @@ Click a code to view it at full size, then scan or save it using the correspondi
    - 屏蔽插件的自动外部跳转
    - 查看插件及活动诊断
 
-6. **软件源、越狱源与快捷应用**  
-   兼容多种软件源与越狱源，支持适配的付费源。
+10. **软件源、越狱源与快捷应用**  
+    兼容多种软件源与越狱源，支持适配的付费源。
 
-   将 GitHub、直链和 OpenList 来源添加为快捷应用，并可在 GitHub 应用详情中下载历史版本。
+    将 GitHub、直链和 OpenList 来源添加为快捷应用，并可在 GitHub 应用详情中下载历史版本。
 
-7. **专业文件处理**  
-   对 IPA、DEB、dylib 等文件进行解压、编辑、依赖调整与重新打包，并支持修复部分自签 App 的文件导入关联。
+11. **专业文件处理**  
+    对 IPA、DEB、dylib 等文件进行解压、编辑、依赖调整与重新打包，并支持修复部分自签 App 的文件导入关联。
 
-8. **安装与设备应用管理**  
-   提供多种安装方式，支持搭配高级安装使用 idevice 安装。查看设备 App 的有效期、权限等详情，并可搜索与收藏 TestFlight 应用。
+12. **安装与设备应用管理**  
+    提供多种安装方式，支持搭配高级安装使用 idevice 安装。查看设备 App 的有效期、权限等详情，并可搜索与收藏 TestFlight 应用。
 
-9. **文件传输与设备互联**  
-   同时支持 WebDAV 服务端与客户端、附近设备发现和 HTTP 文件传输。
+13. **文件传输与设备互联**  
+    同时支持 WebDAV 服务端与客户端、附近设备发现和 HTTP 文件传输。
 
-   可搭配 macOS / Windows 桌面助手 [SideKite Pair](https://github.com/zhosix/sidekitepair)，安装已签名 IPA 或创建远程配对文件。
+    可搭配 macOS / Windows 桌面助手 [SideKite Pair](https://github.com/zhosix/sidekitepair)，安装已签名 IPA 或创建远程配对文件。
 
-10. **个性化与多语言**  
+14. **个性化与多语言**  
     提供多种界面语言、主题色、应用图标和签名页布局，按自己的习惯使用。
 
 > 部分 JIT、高级安装和设备管理功能需要完成设备配对及相关设置，请按 App 内说明操作，具体支持情况以设备和 iOS 版本为准。
